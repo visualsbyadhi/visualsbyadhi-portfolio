@@ -1,0 +1,314 @@
+{
+  "schemaVersion": 2,
+  "meta": {
+    "name": "Adhiraj Singh Rathore",
+    "role": "Graphic Designer",
+    "initials": "visualsbyadhi",
+    "location": "Lucknow, India",
+    "available": true,
+    "availabilityText": "Available for new projects",
+    "email": "visualsbyadhi@gmail.com",
+    "resumeUrl": "#",
+    "brandMark": "✦",
+    "logoOnDark": "/logo-cream.png",
+    "logoOnLight": "/logo-burgundy.png",
+    "logoAssetsV1": true,
+    "accent": "#a3273c",
+    "accent2": "#f4e7d2",
+    "accent3": "#6d1626",
+    "paletteV2": true,
+    "portraitV2": true,
+    "leftPosterCleared": true,
+    "clickHintV1": true,
+    "photoLabelsV1": true,
+    "footerNote": "© 2026 Adhiraj Singh Rathore. All rights reserved.",
+    "madeWith": "Built with ✦ and a lot of coffee"
+  },
+  "nav": [
+    {
+      "label": "About",
+      "target": "#about"
+    },
+    {
+      "label": "Skills",
+      "target": "#skills"
+    },
+    {
+      "label": "Work",
+      "target": "#projects"
+    },
+    {
+      "label": "Journey",
+      "target": "#experience"
+    },
+    {
+      "label": "Contact",
+      "target": "#contact"
+    }
+  ],
+  "hero": {
+    "eyebrow": "Hey there, I'm",
+    "description": "I design and build immersive web experiences where thoughtful design meets clean engineering. Turning ambitious ideas into something people remember.",
+    "primaryCta": "Explore my work",
+    "secondaryCta": "Let's connect"
+  },
+  "about": {
+    "eyebrow": "A little about me",
+    "title": "Young maker. Honest prices. Thoughtful work.",
+    "clickHint": "click it",
+    "portrait": "/about-portrait.jpeg",
+    "paragraphs": [
+      "I'm Adhiraj — a 16-year-old designer and developer from Lucknow, India. I build clean, responsive websites and create graphic design work like posters, logos and social creatives.",
+      "I'm early in my journey, so my prices are some of the lowest in the market. It isn't about doing less — it's about keeping things simple and personal, so you get original, carefully made work without the big-agency bill.",
+      "Every project gets my full attention, from the first sketch to the final pixel. If you're a small business, a creator, or someone with an idea worth putting online, I'd love to build it with you."
+    ],
+    "badges": [
+      "Websites",
+      "Graphic design",
+      "Posters",
+      "Branding"
+    ],
+    "stats": [
+      {
+        "value": 16,
+        "suffix": "",
+        "label": "Years old"
+      },
+      {
+        "value": 100,
+        "suffix": "%",
+        "label": "Custom work"
+      },
+      {
+        "value": 0,
+        "suffix": "",
+        "label": "Hidden fees"
+      }
+    ]
+  },
+  "aboutPage": {
+    "eyebrow": "The person behind the work",
+    "title": "Hey, I'm Adhiraj.",
+    "storyTitle": "A bit more about me",
+    "socialTitle": "Find me online",
+    "gallery": [
+      {
+        "src": "/about-gallery-1.jpeg",
+        "caption": ""
+      },
+      {
+        "src": "/about-gallery-2.jpeg",
+        "caption": ""
+      }
+    ],
+    "socials": [
+      {
+        "id": "instagram",
+        "label": "Instagram",
+        "icon": "◎",
+        "handle": "@visualsbyadhi",
+        "url": "https://instagram.com/visualsbyadhi"
+      },
+      {
+        "id": "linkedin",
+        "label": "LinkedIn",
+        "icon": "in",
+        "handle": "linkedin.com/in/visualsbyadhi",
+        "url": "https://linkedin.com/in/visualsbyadhi"
+      },
+      {
+        "id": "gmail",
+        "label": "Gmail",
+        "icon": "✉",
+        "handle": "visualsbyadhi@gmail.com",
+        "url": "mailto:visualsbyadhi@gmail.com"
+      },
+      {
+        "id": "x",
+        "label": "X",
+        "icon": "✕",
+        "handle": "@visualsbyadhi",
+        "url": "https://x.com/visualsbyadhi"
+      },
+      {
+        "id": "github",
+        "label": "GitHub",
+        "icon": "⌥",
+        "handle": "github.com/visualsbyadhi",
+        "url": "https://github.com/visualsbyadhi"
+      }
+    ],
+    "intro": ""
+  },
+  "skills": {
+    "eyebrow": "My toolkit",
+    "title": "Things I'm good at",
+    "description": "A blend of design sensibility and technical depth, built to take an idea from sketch to shipped.",
+    "topics": [
+      {
+        "name": "Design",
+        "icon": "◈",
+        "items": [
+          {
+            "id": "graphics",
+            "name": "Graphics",
+            "examples": [],
+            "description": ""
+          },
+          {
+            "id": "website-frontend",
+            "name": "Website Frontend",
+            "examples": [],
+            "description": ""
+          },
+          {
+            "id": "brand-identity",
+            "name": "Brand Identity",
+            "examples": [],
+            "description": ""
+          }
+        ],
+        "id": "design"
+      },
+      {
+        "name": "Website Developer",
+        "icon": "⌘",
+        "items": [],
+        "id": "website-developer"
+      },
+      {
+        "name": "Custom Video Editor",
+        "icon": "✳",
+        "items": [],
+        "id": "custom-video-editor"
+      }
+    ]
+  },
+  "projects": {
+    "eyebrow": "Selected work",
+    "title": "Things I've made",
+    "description": "",
+    "items": [
+      {
+        "id": "brand-identity",
+        "title": "",
+        "description": "",
+        "category": "Brand Identity",
+        "images": [
+          {
+            "src": "/project-brand-identity.jpeg",
+            "caption": ""
+          }
+        ],
+        "link": "",
+        "visible": true
+      },
+      {
+        "id": "web-frontend",
+        "title": "",
+        "description": "",
+        "category": "Web Frontend",
+        "images": [
+          {
+            "src": "/project-web-frontend.jpeg",
+            "caption": ""
+          }
+        ],
+        "link": "",
+        "visible": true
+      },
+      {
+        "id": "graphics",
+        "title": "",
+        "description": "",
+        "category": "Graphics",
+        "images": [
+          {
+            "src": "/project-graphics.jpeg",
+            "caption": ""
+          }
+        ],
+        "link": "",
+        "visible": true
+      }
+    ]
+  },
+  "experience": {
+    "eyebrow": "The journey",
+    "title": "Where I've been",
+    "journeyV2": true,
+    "items": [
+      {
+        "role": "Started editing for my Instagram page",
+        "company": "Personal project · Instagram",
+        "period": "2023",
+        "description": "I began by editing my own photos and short clips for my Instagram page — experimenting with colour, crops, typography and pacing. It started with simple posts and reels, but it taught me how a strong visual identity feels, how people respond to different styles, and how to turn a rough idea into something worth stopping for.",
+        "tags": [
+          "Instagram",
+          "Photo editing",
+          "Reels"
+        ]
+      },
+      {
+        "role": "Grew the page — more followers, more reach",
+        "company": "Instagram · Creative growth",
+        "period": "2024",
+        "description": "As the edits got sharper and more consistent, the page started to grow. My posts reached more people, my follower count climbed, and I learned what actually holds attention online — clean composition, clear messaging and a look people can recognise. That feedback loop pushed me to refine my style and edit with an audience in mind.",
+        "tags": [
+          "Content strategy",
+          "Reach",
+          "Visual style"
+        ]
+      },
+      {
+        "role": "Started editing for clients and friends",
+        "company": "Freelance · Low-cost work",
+        "period": "2025",
+        "description": "I began taking editing work from friends and small clients at deliberately low prices. Posters, logos, social creatives and short videos — every project was a chance to practise listening, understanding a brief and delivering something personal without a big-agency budget. Those first paid projects taught me reliability just as much as design.",
+        "tags": [
+          "Freelance",
+          "Branding",
+          "Social creatives"
+        ]
+      },
+      {
+        "role": "Learning AI, web development and design",
+        "company": "Present · Building and practising",
+        "period": "2026",
+        "description": "This year I started exploring AI tools and web development alongside my design work. I'm practising how websites are built — structure, layout, interaction and code — while sharpening my graphic design through daily experiments. The goal is simple: to take an idea from the first sketch all the way to a working, carefully made product.",
+        "tags": [
+          "AI",
+          "Web development",
+          "Graphic design"
+        ]
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Let's make something",
+    "title": "Have an idea? Let's talk.",
+    "description": "I'm always up for an interesting project, a weird idea, or just a good conversation about design and code. My inbox is open.",
+    "cta": "Send me an email",
+    "socials": [
+      {
+        "id": "github",
+        "label": "GitHub",
+        "icon": "⌥",
+        "url": "https://github.com/visualsbyadhi"
+      },
+      {
+        "id": "linkedin",
+        "label": "LinkedIn",
+        "icon": "◈",
+        "url": "https://linkedin.com/in/visualsbyadhi"
+      },
+      {
+        "id": "x",
+        "label": "X",
+        "icon": "✕",
+        "url": "https://x.com/visualsbyadhi"
+      }
+    ]
+  },
+  "socialsV2": true
+}

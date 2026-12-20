@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <script src="theme-init.js"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#1a080e" />
+  <meta name="description" content="An interactive, fully editable aurora-glass portfolio." />
+  <link rel="icon" href="/logo-cream.png" />
+  <title>Adhiraj Singh Rathore — Graphic Designer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient background -->
+  <div class="aurora" aria-hidden="true">
+    <div class="blob blob-a"></div>
+    <div class="blob blob-b"></div>
+    <div class="blob blob-c"></div>
+    <div class="blob blob-d"></div>
+    <div class="grid-overlay"></div>
+    <div class="noise"></div>
+  </div>
+
+  <!-- Faux editing-software canvas: drifting panels, rulers and crop marks -->
+  <div class="studio-bg" id="studioBg">
+    <div class="studio-ruler studio-ruler-top" aria-hidden="true"></div>
+    <div class="studio-ruler studio-ruler-left" aria-hidden="true"></div>
+    <div class="studio-crop studio-crop-tl" aria-hidden="true"></div>
+    <div class="studio-crop studio-crop-br" aria-hidden="true"></div>
+    <div class="studio-selection" aria-hidden="true"><i></i><i></i><i></i><i></i><span>W 330 · H 410</span></div>
+
+    <div class="studio-float studio-float-a" aria-hidden="true">
+      <div class="studio-panel studio-layers" style="--depth:16">
+        <div class="studio-panel-head"><span class="studio-dots"><i></i><i></i><i></i></span><span class="studio-title">LAYERS</span><span class="studio-min">▢</span></div>
+        <div class="studio-layer active"><i class="layer-icon">◈</i><span class="layer-name">hero / wordmark</span><i class="layer-eye">◉</i></div>
+        <div class="studio-layer"><i class="layer-icon">▧</i><span class="layer-name">about / portrait</span><i class="layer-eye">◉</i></div>
+        <div class="studio-layer"><i class="layer-icon">▤</i><span class="layer-name">poster_stack</span><i class="layer-eye">◌</i></div>
+        <div class="studio-layer"><i class="layer-icon">◩</i><span class="layer-name">grain + glow</span><i class="layer-eye">◉</i></div>
+      </div>
+    </div>
+
+    <div class="studio-float studio-float-b" aria-hidden="true">
+      <div class="studio-panel studio-props" style="--depth:22">
+        <div class="studio-panel-head"><span class="studio-dots"><i></i><i></i><i></i></span><span class="studio-title">PROPERTIES</span></div>
+        <div class="studio-prop"><span>X</span><div class="studio-track"><i style="--fill:64%"></i></div><b>064</b></div>
+        <div class="studio-prop"><span>Y</span><div class="studio-track"><i style="--fill:38%"></i></div><b>038</b></div>
+        <div class="studio-prop"><span>W</span><div class="studio-track"><i style="--fill:82%"></i></div><b>330</b></div>
+        <div class="studio-prop"><span>H</span><div class="studio-track"><i style="--fill:71%"></i></div><b>410</b></div>
+      </div>
+    </div>
+
+    <div class="studio-float studio-float-c" aria-hidden="true">
+      <div class="studio-panel studio-color">
+        <div class="studio-panel-head"><span class="studio-dots"><i></i><i></i><i></i></span><span class="studio-title">SWATCHES</span></div>
+        <div class="studio-swatch-row"><i style="--sw:#a3273c"></i><i style="--sw:#6d1626"></i><i style="--sw:#f4e7d2"></i><i style="--sw:#2a0c15"></i></div>
+        <div class="studio-code">HEX  A3273C</div>
+      </div>
+    </div>
+
+    <div class="studio-float studio-float-d" aria-hidden="true">
+      <div class="studio-toolbar" style="--depth:26">
+        <img class="brand-logo studio-logo" data-logo-mark src="/logo-cream.png" alt="" aria-hidden="true" />
+        <span class="tool">✥</span><span class="tool">▣</span><span class="tool">⌁</span><span class="tool active">✦</span><span class="tool">◯</span><span class="tool">⤢</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+  <div class="cursor-hud" id="cursorHud" aria-hidden="true"><i class="hud-h"></i><i class="hud-v"></i><span class="hud-coord" id="hudCoord">000 · 000</span></div>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Top bar -->
+  <header class="topbar" id="topbar">
+    <a class="brand" href="#home" aria-label="Home">
+      <span class="brand-mark" id="brandMark">✦</span>
+      <img class="brand-logo brand-logo-top" data-logo-mark src="/logo-cream.png" alt="visualsbyadhi logo" />
+      <span class="brand-name" id="brandName">Portfolio</span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Main navigation"></nav>
+
+    <div class="topbar-actions">
+      <button class="icon-btn" id="themeBtn" title="Switch to light theme (ivory cream)" aria-label="Switch to light theme (ivory cream)">☀</button>
+      <button class="icon-btn menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main id="app"></main>
+
+  <!-- Full-page About Me, opened by clicking the portrait -->
+  <div class="page-root" id="aboutPage" aria-hidden="true" role="dialog" aria-modal="true" aria-label="About me">
+    <div class="page-scroll">
+      <button class="page-close" id="aboutPageClose" aria-label="Close about page">✕ <span>Close</span></button>
+      <div id="aboutPageContent"></div>
+    </div>
+  </div>
+
+  <!-- Photo gallery lightbox -->
+  <div class="gallery-root" id="galleryRoot" aria-hidden="true"></div>
+
+  <!-- Project detail modal -->
+  <div class="modal-root" id="modalRoot"></div>
+
+  <div class="toast-stack" id="toasts" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

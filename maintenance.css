@@ -1,0 +1,54 @@
+:root {
+  --bg: #1a080e;
+  --bg-soft: #2a0c15;
+  --text: #f4e7d2;
+  --muted: rgba(244, 231, 210, .66);
+  --faint: rgba(244, 231, 210, .38);
+  --line: rgba(244, 231, 210, .14);
+  --accent: #a3273c;
+}
+html[data-theme="light"] {
+  --bg: #f4e7d2;
+  --bg-soft: #fffaf0;
+  --text: #5a1422;
+  --muted: rgba(90, 20, 34, .68);
+  --faint: rgba(90, 20, 34, .42);
+  --line: rgba(90, 20, 34, .14);
+  --accent: #8f2033;
+}
+* { box-sizing: border-box; }
+html, body { min-height: 100%; }
+body {
+  margin: 0; background: radial-gradient(ellipse at 50% -10%, var(--bg-soft), var(--bg) 60%);
+  color: var(--text); font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  display: grid; place-items: center; padding: 24px; overflow: hidden;
+}
+.m-glow {
+  position: fixed; width: min(70vw, 700px); aspect-ratio: 1; border-radius: 50%;
+  background: var(--accent); opacity: .09; filter: blur(90px); pointer-events: none;
+  animation: m-breathe 6s ease-in-out infinite;
+}
+@keyframes m-breathe { 50% { transform: scale(1.12); opacity: .14; } }
+.m-wrap { position: relative; width: min(480px, 100%); }
+.m-card {
+  padding: 48px 40px 38px; text-align: center;
+  border: 1px solid var(--line); border-radius: 22px;
+  background: color-mix(in srgb, var(--bg-soft) 72%, transparent);
+  box-shadow: 0 24px 70px rgba(0, 0, 0, .18);
+  backdrop-filter: blur(18px);
+}
+.m-kicker {
+  display: inline-flex; align-items: center; gap: 8px; color: var(--muted);
+  font-size: 10px; font-weight: 600; letter-spacing: .18em;
+}
+.m-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 18%, transparent); }
+.m-mark { margin: 22px 0 10px; color: var(--accent); font-size: 30px; line-height: 1; }
+.m-card h1 {
+  margin: 0 0 14px; font-family: 'Space Grotesk', ui-sans-serif, system-ui, sans-serif;
+  font-size: clamp(32px, 7vw, 44px); font-weight: 600; letter-spacing: -.045em; line-height: 1.05;
+}
+.m-message { margin: 0 auto; max-width: 34ch; color: var(--muted); font-size: 14px; line-height: 1.65; }
+.m-rule { width: 46px; height: 1px; margin: 26px auto 18px; background: var(--line); }
+.m-rule i { display: block; width: 18px; height: 1px; background: var(--accent); }
+.m-foot { margin: 0; color: var(--faint); font-size: 11px; letter-spacing: .05em; }
+@media (prefers-reduced-motion: reduce) { .m-glow { animation: none; } }
